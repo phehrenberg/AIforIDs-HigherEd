@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.686
+Ahh...The blank page.
+
+00:00:02.686 --> 00:00:03.782
+For some designers
+
+00:00:03.782 --> 00:00:06.221
+The hardest part
+can just be getting started.
+
+00:00:06.221 --> 00:00:08.943
+Fortunately,
+this is one place where GenAI can make
+
+00:00:08.943 --> 00:00:12.442
+a huge impact just by serving
+as a thought partner for you.
+
+00:00:12.513 --> 00:00:15.623
+To start off, we're going to talk about
+prompting, which is telling an AI
+
+00:00:15.623 --> 00:00:17.179
+model what you want.
+
+00:00:17.179 --> 00:00:20.113
+Many people treat ChatGPT
+or Gemini like chatbots
+
+00:00:20.113 --> 00:00:23.117
+where you ask a question
+and get an extended answer.
+
+00:00:23.188 --> 00:00:25.839
+But here we want
+to be much more intentional.
+
+00:00:25.839 --> 00:00:28.490
+Compare these two prompts and the results.
+
+00:00:28.490 --> 00:00:33.615
+What are some learning objectives for a 45-
+minute course on vaccine Misinformation?
+
+00:00:33.686 --> 00:00:36.514
+You're an instructional designer
+building a 45-minute course
+
+00:00:36.514 --> 00:00:39.519
+for medical professionals
+about vaccine misinformation.
+
+00:00:39.519 --> 00:00:40.897
+The goal of the course is to promote
+
+00:00:40.897 --> 00:00:44.185
+vaccine uptake using evidence-
+based conversational methods.
+
+00:00:44.291 --> 00:00:46.977
+List four learning objectives
+that use active verbs
+
+00:00:46.977 --> 00:00:48.532
+are learner appropriate to higher degree
+
+00:00:48.532 --> 00:00:52.279
+professionals and are measurable
+in the context of an on-demand course.
+
+00:00:52.350 --> 00:00:54.541
+The outputs are below
+for you to take a look at,
+
+00:00:54.541 --> 00:00:57.864
+but which do you think is going
+to give you a better starting point?
+
+00:00:57.970 --> 00:01:00.727
+This admittedly requires
+a little more groundwork on your part,
+
+00:01:00.727 --> 00:01:05.287
+but effective prompting is the best way
+to improve your productivity with GenAI
+
+00:01:05.358 --> 00:01:08.080
+So let's break down
+what goes into an effective prompt.

@@ -1,0 +1,287 @@
+WEBVTT
+
+00:00:00.320 --> 00:00:01.246
+We're going to switch things
+
+00:00:01.246 --> 00:00:05.057
+up now and I'm going to ask you to follow
+along as I demo a couple of platforms
+
+00:00:05.057 --> 00:00:08.975
+you can use to generate content
+like graphics or even videos and voiceover.
+
+00:00:09.046 --> 00:00:11.753
+Again, I'm trying to use platforms
+to have free tiers, though.
+
+00:00:11.753 --> 00:00:15.172
+As we'll see, they're somewhat limited
+and most operate on a credit basis.
+
+00:00:15.172 --> 00:00:18.164
+So it's possible to burn through
+your allotment rather quickly.
+
+00:00:18.378 --> 00:00:19.767
+Starting with static visuals
+
+00:00:19.767 --> 00:00:22.759
+Let's look at Canvas Magic Studio. 
+Right off the bat
+
+00:00:22.830 --> 00:00:26.036
+I’ll point out that your credits are displayed
+at the bottom and one gets used up
+
+00:00:26.036 --> 00:00:29.028
+every time you generate visuals.
+
+00:00:29.099 --> 00:00:31.770
+This stresses the importance 
+of effective prompting:
+
+00:00:31.770 --> 00:00:33.622
+Get close the first time
+and you won't have to worry
+
+00:00:33.622 --> 00:00:37.006
+about using a credit
+for every tweak of your prompt.
+
+00:00:37.077 --> 00:00:37.825
+You can see here
+
+00:00:37.825 --> 00:00:40.817
+that it is mostly just the prompt window.
+
+00:00:40.817 --> 00:00:45.020
+If you toggle open the styles button,
+you can specify some of the aesthetics that
+
+00:00:45.020 --> 00:00:50.576
+you're going for, but uploading a reference
+photo is a paid feature, unfortunately.
+
+00:00:50.647 --> 00:00:54.458
+So here I'm just putting in a prompt sort
+of going along with the medical theme
+
+00:00:54.458 --> 00:00:59.160
+of Kassondra's project.
+And let's see what it loads.
+
+00:01:09.311 --> 00:01:10.344
+We've got four options,
+
+00:01:10.344 --> 00:01:15.757
+so let's take a look at the first one
+and I'll make it a little bit bigger.
+
+00:01:15.829 --> 00:01:16.399
+Not bad.
+
+00:01:16.399 --> 00:01:18.464
+It's a largely photorealistic style.
+
+00:01:18.464 --> 00:01:22.311
+The most obvious thing to note
+is that the text on
+
+00:01:22.311 --> 00:01:28.330
+the presentation is relatively garbled
+and in some cases gibberish.
+
+00:01:28.402 --> 00:01:32.889
+This is a pretty common flaw
+with the visual models, as we know.
+
+00:01:32.961 --> 00:01:38.125
+Looking through all of the options
+seems to be the case for all of them.
+
+00:01:44.465 --> 00:01:48.347
+And one other thing I'm noting is,
+given that we didn't specify
+
+00:01:48.347 --> 00:01:52.265
+the ethnicity of the speaker,
+it seems like the model
+
+00:01:52.265 --> 00:01:56.076
+has defaulted to giving us options
+that are just white men
+
+00:01:56.076 --> 00:01:59.139
+for the speakers.
+
+00:02:00.742 --> 00:02:03.663
+I've gone ahead and edited our prompt
+a little bit
+
+00:02:03.663 --> 00:02:06.405
+so that now I have specified
+
+00:02:06.405 --> 00:02:10.644
+that the speaker is a black woman
+and I also clarified
+
+00:02:10.786 --> 00:02:17.019
+that the presentation, including posters
+or data on a slideshow, shouldn't
+
+00:02:17.019 --> 00:02:22.041
+be visible in the hopes of getting rid
+of our issue with garbled text.
+
+00:02:22.113 --> 00:02:25.318
+And here we can see that
+the options that it's given us
+
+00:02:25.318 --> 00:02:29.521
+are a lot more tailored to that request,
+and it has even cropped out
+
+00:02:29.663 --> 00:02:33.653
+some of the text
+that was causing an issue before.
+
+00:02:33.724 --> 00:02:35.433
+I've toggled over to graphics mode.
+
+00:02:35.433 --> 00:02:40.099
+Previously we were looking at images
+and I've requested, now, logos
+
+00:02:40.099 --> 00:02:44.266
+representing vaccine hesitancy
+and specified that they should be
+
+00:02:44.266 --> 00:02:47.294
+in a more simplistic style
+and black and white.
+
+00:02:47.294 --> 00:02:51.426
+Here we can see that
+this one is obviously red,
+
+00:02:51.497 --> 00:02:53.349
+but it looks like for the other ones
+
+00:02:53.349 --> 00:02:56.875
+it's given us some general logos
+that we might be able to work with.
+
+00:02:57.053 --> 00:03:00.152
+The main distinction
+between images and graphics seems to be
+
+00:03:00.187 --> 00:03:03.251
+images are for more photorealistic
+elements.
+
+00:03:03.393 --> 00:03:09.448
+Graphics are more for these illustrations
+or what look like vector based images.
+
+00:03:09.555 --> 00:03:14.327
+So here, instead of asking for vectors
+or this more simple logo, I'm going to ask
+
+00:03:14.327 --> 00:03:17.569
+for an illustration
+representing a physician caring
+
+00:03:17.569 --> 00:03:19.314
+for their patient
+
+00:03:30.890 --> 00:03:34.416
+Definitely seems to fit the subject
+matter.
+
+00:03:34.416 --> 00:03:36.660
+This is a fairly conventional art style
+
+00:03:36.660 --> 00:03:41.397
+that has sort of permeated the Internet
+in recent years.
+
+00:03:41.503 --> 00:03:42.928
+Nothing obviously wrong with it.
+
+00:03:42.928 --> 00:03:46.953
+The prompt was fairly specific,
+but I'm going ahead and adding
+
+00:03:46.953 --> 00:03:52.046
+some details just to see
+if I can mess up the generation.
+
+00:03:52.046 --> 00:03:56.427
+So I've specified that the physician
+and the patient should be shaking hands.
+
+00:04:04.690 --> 00:04:08.751
+This one worked out relatively okay.
+
+00:04:08.822 --> 00:04:12.455
+This one, we're starting
+to see more issues with the hands.
+
+00:04:12.526 --> 00:04:14.948
+And here the hands seem 
+to have melted together.
+
+00:04:14.948 --> 00:04:18.011
+So this is not just an issue,
+it would appear,
+
+00:04:18.011 --> 00:04:22.463
+with photorealistic elements,
+but generative models
+
+00:04:22.463 --> 00:04:27.984
+continue to have issue with these sort
+of finer details and complexities,
+
+00:04:27.984 --> 00:04:29.694
+even for illustration.
+
+00:04:29.694 --> 00:04:31.902
+Really quickly,
+I do want to pivot and show you
+
+00:04:31.902 --> 00:04:34.181
+Adobe's Firefly,
+which has a limited free tier,
+
+00:04:34.181 --> 00:04:37.957
+but you may also have access to
+if you're on a Creative Cloud account.
+
+00:04:38.028 --> 00:04:41.376
+In particular I want to note,
+in contrast to Canva,
+
+00:04:41.447 --> 00:04:45.187
+that it has toggles here for helping
+you refine images that it outputs,
+
+00:04:45.187 --> 00:04:49.319
+in particular providing references,
+specifying compositions and style
+
+00:04:49.390 --> 00:04:50.779
+and more.
+
+00:04:50.779 --> 00:04:52.952
+We'll still see a converge
+on particular esthetics
+
+00:04:52.952 --> 00:04:55.837
+and it'll struggle with some of the same
+things that we've already highlighted.
+
+00:04:55.837 --> 00:04:58.864
+But it is another option for you
+to look into further and experiment with.
